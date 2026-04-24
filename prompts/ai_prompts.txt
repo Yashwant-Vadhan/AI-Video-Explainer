@@ -1,0 +1,26 @@
+Create a 2–3 minute animated explainer video script on the topic:
+“Process Scheduling and its Types in Operating Systems”
+Use the Feynman Technique: explain it as if teaching a 16-year-old beginner.
+Requirements:
+1. Use very simple language.
+2. Use ONE concrete analogy throughout the video.
+   Analogy: A restaurant kitchen where the CPU is the chef and processes are customer orders.
+3. Explain:
+   - What process scheduling is
+   - Why it is needed
+   - FCFS scheduling
+   - SJF scheduling
+   - Priority scheduling
+   - Round Robin scheduling
+   - Multilevel Queue scheduling
+4. Give a short real-life example for each type using the same restaurant analogy.
+5. Make the script suitable for a 2–3 minute video.
+6. Divide the output into scenes with:
+   - Scene number
+   - Voiceover narration
+   - Visual suggestion
+   - On-screen text
+7. End with a simple summary comparing all scheduling types.
+8. Keep the tone clear, student-friendly, and engaging.
+The final output should be ready to use for making an AI animated explainer video.
+
