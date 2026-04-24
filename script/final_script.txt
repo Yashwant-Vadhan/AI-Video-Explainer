@@ -1,0 +1,78 @@
+**FULL VIDEO SCRIPT — "Process Scheduling and its Types in Operating Systems"**
+**Duration: 2–3 minutes | Style: Animated Explainer | Tone: Student-friendly, engaging**
+**Core Analogy: A restaurant kitchen — CPU = Chef, Processes = Customer Orders**
+
+---
+
+**SCENE 1 — Hook (0:00–0:18)**
+VOICEOVER: "Imagine a busy restaurant kitchen. Orders are flying in — pasta, burgers, sushi. But there's only ONE chef. The chef can only cook ONE dish at a time. So — who gets cooked first? That's exactly the problem your computer faces every single second."
+VISUAL: Animated restaurant kitchen. Order tickets raining down. One cartoon chef sweating at the stove. Bright and playful style.
+ON-SCREEN TEXT: "One Chef. Many Orders." | "CPU = Chef" | "Processes = Customer Orders"
+
+---
+
+**SCENE 2 — What is Process Scheduling? (0:18–0:40)**
+VOICEOVER: "Your computer runs many programs at once — a browser, music, downloads. Each of these is a process — like a customer order. But your CPU, the brain of the computer, can only handle one thing at a time. Process scheduling is the rule book the Operating System uses to decide: which process runs next, and for how long."
+VISUAL: Split screen — left side shows a laptop with browser, music player, and downloader open. Right side shows the kitchen with three order tickets and one chef. An arrow connects both sides.
+ON-SCREEN TEXT: "Process = A Running Program" | "CPU Handles ONE at a Time" | "Scheduling = Deciding Who's Next"
+
+---
+
+**SCENE 3 — Why is Scheduling Needed? (0:40–0:58)**
+VOICEOVER: "Without scheduling — chaos! If the chef just randomly grabbed any order, some customers would wait forever. Others would never get their food. Scheduling keeps things fast, fair, and efficient. It makes sure no process is ignored and the CPU is always doing useful work."
+VISUAL: Chef randomly picking tickets — some tables happy, many frustrated with long wait timers. Then chaos fades and a neat checklist appears, showing order restored.
+ON-SCREEN TEXT: "Without Scheduling → Chaos" | "Goals: Fair + Fast + Efficient" | "No CPU Idle Time Wasted"
+
+---
+
+**SCENE 4 — FCFS: First Come, First Served (0:58–1:15)**
+VOICEOVER: "The simplest rule: First Come, First Served. The first order placed is the first one cooked. Table 1 ordered pasta? Chef makes pasta first — no matter how long it takes. Simple and fair — but if Table 1 ordered a huge 3-course meal, everyone else waits forever. In computers, one long process can block all the others."
+VISUAL: A queue of order tickets. Chef picks the very first one. Other tickets wait in a straight line. A long ticket at the front causes a long delay for everyone behind it.
+ON-SCREEN TEXT: "FCFS — First Come, First Served" | "Queue Order: T1 → T2 → T3" | "Problem: Long Jobs Block Short Ones"
+
+---
+
+**SCENE 5 — SJF: Shortest Job First (1:15–1:33)**
+VOICEOVER: "Smarter! Shortest Job First — the chef looks at all the orders and cooks the quickest one first. A simple toast takes 2 minutes? Do it now! That long lasagne? It can wait. This reduces the average waiting time for everyone. But — what if the lasagne keeps waiting while shorter orders keep coming in? That's called starvation."
+VISUAL: Chef with a magnifying glass inspecting all order tickets and sorting them by cook time. Small toast ticket moves to front. Lasagne ticket stuck at the back with a growing "Waiting…" timer.
+ON-SCREEN TEXT: "SJF — Shortest Job First" | "Shortest Burst Time → Goes First" | "Risk: Starvation of Long Processes"
+
+---
+
+**SCENE 6 — Priority Scheduling (1:33–1:50)**
+VOICEOVER: "Now the restaurant has VIP customers. A celebrity walks in — their order skips the entire queue, no matter when they arrived. That's Priority Scheduling. Each process gets a priority number. Higher priority means you go first. The OS uses this for urgent system tasks — like security checks — that must run immediately."
+VISUAL: A VIP customer with a star badge walks past the regular queue. The chef immediately takes their ticket. Regular customers groan. Priority numbers 1, 2, 3 float above the order tickets.
+ON-SCREEN TEXT: "Priority Scheduling" | "Higher Priority = Runs First" | "Risk: Low-Priority Processes May Starve"
+
+---
+
+**SCENE 7 — Round Robin Scheduling (1:50–2:10)**
+VOICEOVER: "What if we tried to be perfectly fair? Round Robin gives every order exactly the same time slot — say, 2 minutes each. Chef works on pasta for 2 minutes, then switches to burger, then sushi, then back to pasta. Everyone gets a turn! This is how most modern computers actually work — it feels like everything is running at the same time."
+VISUAL: A clock showing the time quantum. Chef cycling between 3 dishes with a timer buzzing after each slot. An animated circular arrow shows the cycle. Each dish progresses a little every round.
+ON-SCREEN TEXT: "Round Robin" | "Time Quantum = Fixed Time Per Process" | "Fair! Everyone Gets a Turn" | "Used in Modern OS Multitasking"
+
+---
+
+**SCENE 8 — Multilevel Queue Scheduling (2:10–2:35)**
+VOICEOVER: "Big restaurants have different stations — a sushi bar, a grill, a dessert counter. Each station handles its own type of order with its own rules. That's Multilevel Queue Scheduling. Processes are grouped by type — system tasks, interactive apps, background jobs — each in its own queue with its own scheduling rule. The OS manages all the queues together to keep everything running smoothly."
+VISUAL: Restaurant with 3 distinct stations labeled: System Tasks, Interactive Apps, Background Jobs. Each station has its own queue and chef. Arrows show orders going to the right station automatically.
+ON-SCREEN TEXT: "Multilevel Queue Scheduling" | "Different Queues for Different Process Types" | "Each Queue Has Its Own Rule" | "Priority: System > Interactive > Background"
+
+---
+
+**CLOSING SUMMARY SLIDE (2:35–2:55)**
+VOICEOVER: "So let's wrap it up. FCFS is simple — first in, first out. SJF is smart — shortest task goes first. Priority Scheduling gives urgent tasks the VIP treatment. Round Robin is fair — everyone gets equal time. And Multilevel Queue handles all types of tasks like a well-organised restaurant with multiple stations. That's process scheduling — your OS working behind the scenes, every single second, to keep things running smoothly. See you in the next one!"
+VISUAL: A final comparison card animates in with all 5 types listed as rows — each with its kitchen analogy, benefit, and drawback. Upbeat closing music. Channel logo appears.
+ON-SCREEN TEXT:
+| Type | Analogy | Best For | Drawback |
+| FCFS | First order, first served | Simple & fair | Long jobs block short ones |
+| SJF | Quickest dish cooked first | Min. wait time | Long jobs may starve |
+| Priority | VIP orders jump the queue | Urgent tasks first | Low-priority may never run |
+| Round Robin | Equal time per order | Fair multitasking | Context-switching overhead |
+| Multilevel Queue | Separate kitchen stations | Mixed workloads | Complex to manage |
+
+---
+
+*End of Script — Total Duration: ~2 min 55 sec*
+*Voiceover style: Friendly, clear, enthusiastic — like a good YouTube teacher*
+*Animation style: 2D cartoon, bright colours, consistent restaurant kitchen setting throughout*
